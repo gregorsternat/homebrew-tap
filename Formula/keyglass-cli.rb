@@ -5,9 +5,9 @@
 class KeyglassCli < Formula
   desc "Command-line access to the Keyglass macOS app"
   homepage "https://keyglass.dev"
-  url "https://github.com/gregorsternat/keyglass-releases/releases/download/v1.0.0-2/KeyglassCLIWrapper-1.0.0-2.tar.gz"
-  version "1.0.0.2"
-  sha256 "dd90f12f4b96cd0ea560137d9adfdb4b3ebd6c6dd73c85c94e64149a897b6a21"
+  url "https://github.com/gregorsternat/keyglass-releases/releases/download/v1.0.1-3/KeyglassCLIWrapper-1.0.1-3.tar.gz"
+  version "1.0.1.3"
+  sha256 "5c0142d5d546affd526ce364a0ae51f918e8cdda397b2c523b23cd0bdf42c789"
   license :cannot_represent
 
   def install
